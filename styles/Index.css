@@ -132,7 +132,7 @@ body.dark-mode .navbar {
 h1 {
     display: inline-block;
     line-height: 1.2;
-    font-family: 'Tangerine', cursive, sans-serif;
+    font-family: 'Tangerine', sans-serif;
     font-size: clamp(2.5rem, 5vw, 4.2rem);
 }
 
