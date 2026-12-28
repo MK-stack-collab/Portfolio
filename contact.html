@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact | MK</title>
+    <link rel="stylesheet" href="styles/Index.css">
+    <link rel="stylesheet" href="styles/contact.css">
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Tangerine">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+</head>
+<body>
+    <nav class="navbar">
+        <a href="index.html" class="logo">
+            <img src="images/mk2.png" alt="MK Logo">
+        </a>
+        <button type="button" id="lightdarkbtn">
+            <i class="fa-regular fa-moon"></i>
+        </button>
+        <ul class="nav-links" id="navLinks">
+    <li><a href="index.html">Home</a></li>
+    <li><a href="about.html">About</a></li>  
+    <li><a href="article.html">Articles</a></li>
+    <li><a href="project.html">Projects</a></li>
+       </ul>
+        <div class="menu" id="menu">
+            <i class="fa-solid fa-bars"></i>
+        </div>
+    </nav>
+
+    <main class="contact-page">
+        <section class="page-header">
+            <h1>Get in Touch</h1>
+            <p class="page-subtitle">
+                Have a question, project idea, or just want to connect? Send a message below or reach out on social media.
+            </p>
+        </section>
+
+        <section class="contact-grid">
+            <div class="contact-card contact-info">
+                <h2>Let's Connect</h2>
+                <p>
+                    I'm open to collaborating on frontend practice projects, sharing web development tips, and learning with other developers.
+                </p>
+
+                <ul class="info-list">
+    <li>
+        <i class="fa-regular fa-envelope"></i>
+        <a href="mailto:michaelfortune343@gmail.com">michaelfortune343@gmail.com</a>
+    </li>
+    <li>
+        <i class="fa-brands fa-github"></i>
+        <a href="https://github.com/MK-stack-collab" target="_blank" rel="noopener noreferrer">MK-stack-collab</a>
+    </li>
+    <li>
+        <i class="fa-brands fa-linkedin"></i>
+        <a href="https://www.linkedin.com/in/michael-f-987177459/" target="_blank" rel="noopener noreferrer">LinkedIn Profile</a>
+    </li>
+</ul>
+
+
+                <ul class="social-links">
+                    <li><a href="https://github.com/MK-stack-collab"><i class="fa-brands fa-github"></i></a></li>
+                    <li><a href="https://www.linkedin.com/in/michael-f-987177459/"><i class="fa-brands fa-linkedin"></i></a></li>
+                    <!-- <li><a href="#"><i class="fa-brands fa-instagram"></i></a></li> -->
+                    <!-- <li><a href="#"><i class="fa-brands fa-x-twitter"></i></a></li> -->
+                    <li><a href="#"><i class="fa-brands fa-discord"></i></a></li>
+                </ul>
+            </div>
+
+            <form class="contact-card contact-form" id="contactForm">
+                <h2>Send a Message</h2>
+
+                <div class="form-group">
+                    <label for="name">Name</label>
+                    <input type="text" id="name" name="name" placeholder="Your name" required>
+                </div>
+
+                <div class="form-group">
+                    <label for="email">Email</label>
+                    <input type="email" id="email" name="email" placeholder="you@example.com" required>
+                </div>
+
+                <div class="form-group">
+                    <label for="message">Message</label>
+                    <textarea id="message" name="message" rows="5" placeholder="Write your message here..." required></textarea>
+                </div>
+
+                <button type="submit" class="btn btn-primary">Send Message</button>
+                <p class="form-status" id="formStatus"></p>
+            </form>
+        </section>
+    </main>
+
+    <footer class="site-footer">
+        <div class="footer-inner">
+            <p class="footer-copy">&copy; 2026 Michael Fortune. Built with HTML, CSS &amp; JavaScript.</p>
+
+            <ul class="footer-nav">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="project.html">Projects</a></li>
+                <li><a href="article.html">Articles</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+
+           <ul class="footer-links">
+    <li>
+        <a href="https://github.com/MK-stack-collab" target="_blank" rel="noopener noreferrer" aria-label="GitHub">
+            <i class="fa-brands fa-github"></i>
+        </a>
+    </li>
+    <li>
+        <a href="mailto:michaelfortune343@gmail.com" aria-label="Email">
+            <i class="fa-regular fa-envelope"></i>
+        </a>
+    </li>
+</ul>
+
+        </div>
+    </footer>
+
+
+    <script src="script.js"></script>
+</body>
+</html>

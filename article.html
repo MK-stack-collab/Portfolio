@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Articles | MK</title>
+    <link rel="stylesheet" href="styles/Index.css">
+    <link rel="stylesheet" href="styles/articles.css">
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Tangerine">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+</head>
+<body>
+    <nav class="navbar">
+        <a href="index.html" class="logo">
+            <img src="images/mk2.png" alt="MK Logo">
+        </a>
+        <button type="button" id="lightdarkbtn">
+            <i class="fa-regular fa-moon"></i>
+        </button>
+        <ul class="nav-links" id="navLinks">
+    <li><a href="index.html">Home</a></li>
+    <li><a href="about.html">About</a></li>  
+    <li><a href="article.html" class="active">Articles</a></li>
+    <li><a href="project.html">Projects</a></li>
+       </ul>
+        <div class="menu" id="menu">
+            <i class="fa-solid fa-bars"></i>
+        </div>
+    </nav>
+
+    <main class="articles-page">
+        <section class="page-header">
+            <h1>Articles &amp; Notes</h1>
+            <p class="page-subtitle">
+                Short write-ups on frontend basics, layout habits, and lessons picked up while building projects.
+            </p>
+        </section>
+
+        <section class="articles-grid">
+            <article class="article-card">
+                <div class="article-meta">
+                    <span class="article-tag">CSS</span>
+                    <span class="article-date">4 min read</span>
+                </div>
+                <h2>Keeping Light and Dark Mode Consistent Across Pages</h2>
+                <p>
+                    How a shared script, `localStorage`, and consistent class names keep theme state in sync when moving between multiple HTML files.
+                </p>
+                <a href="#" class="article-link">Read note <i class="fa-solid fa-arrow-right"></i></a>
+            </article>
+
+            <article class="article-card">
+                <div class="article-meta">
+                    <span class="article-tag">Layout</span>
+                    <span class="article-date">5 min read</span>
+                </div>
+                <h2>Designing Responsive Cards for Mobile and Desktop</h2>
+                <p>
+                    Practical notes on spacing, typography scale, and CSS Grid breakpoints so cards stay readable on narrow screens.
+                </p>
+                <a href="#" class="article-link">Read note <i class="fa-solid fa-arrow-right"></i></a>
+            </article>
+
+            <article class="article-card">
+                <div class="article-meta">
+                    <span class="article-tag">JavaScript</span>
+                    <span class="article-date">6 min read</span>
+                </div>
+                <h2>Small DOM Projects That Teach Real State Habits</h2>
+                <p>
+                    Why building counters, task lists, and simple lookup tools helps clarify events, arrays, and user input edge cases.
+                </p>
+                <a href="#" class="article-link">Read note <i class="fa-solid fa-arrow-right"></i></a>
+            </article>
+        </section>
+    </main>
+
+    <footer class="site-footer">
+        <div class="footer-inner">
+            <p class="footer-copy">&copy; 2026 Michael Fortune. Built with HTML, CSS &amp; JavaScript.</p>
+
+            <ul class="footer-nav">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="project.html">Projects</a></li>
+                <li><a href="article.html">Articles</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+
+           <ul class="footer-links">
+    <li>
+        <a href="https://github.com/MK-stack-collab" target="_blank" rel="noopener noreferrer" aria-label="GitHub">
+            <i class="fa-brands fa-github"></i>
+        </a>
+    </li>
+    <li>
+        <a href="mailto:michaelfortune343@gmail.com" aria-label="Email">
+            <i class="fa-regular fa-envelope"></i>
+        </a>
+    </li>
+</ul>
+
+        </div>
+    </footer>
+
+
+    <script src="script.js"></script>
+</body>
+</html>

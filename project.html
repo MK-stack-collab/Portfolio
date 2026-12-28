@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Projects | MK</title>
+    <link rel="stylesheet" href="styles/Index.css">
+    <link rel="stylesheet" href="styles/projects.css">
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Tangerine">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+</head>
+
+<body>
+    <nav class="navbar">
+        <a href="index.html" class="logo">
+            <img src="images/mk2.png" alt="MK Logo">
+        </a>
+        <button type="button" id="lightdarkbtn">
+            <i class="fa-regular fa-moon"></i>
+        </button>
+
+        <ul class="nav-links" id="navLinks">
+    <li><a href="index.html">Home</a></li>
+    <li><a href="about.html">About</a></li>  
+    <li><a href="article.html">Articles</a></li>
+    <li><a href="project.html" class="active">Projects</a></li>
+       </ul>
+
+       
+
+        <div class="menu" id="menu">
+            <i class="fa-solid fa-bars"></i>
+        </div>
+    </nav>
+
+    <main class="projects-page">
+        <section class="page-header">
+            <h1>My Projects</h1>
+            <p class="page-subtitle">
+                Practice builds and web projects focused on responsive layouts, clean UI, and JavaScript logic.
+            </p>
+        </section>
+
+        <section class="projects-grid">
+            <article class="project-card">
+                <div class="project-top">
+                    <span class="project-tag">HTML • CSS • JS</span>
+                </div>
+                <h2>Personal Portfolio Website</h2>
+                <p>
+                    Multi-page responsive portfolio featuring a mobile navigation drawer, persistent dark mode toggle, and custom hero layout.
+                </p>
+                <div class="project-links">
+                    <a href="index.html" class="btn btn-primary">View Live</a>
+                    <a href="#" class="btn btn-outline">Code</a>
+                </div>
+            </article>
+
+            <article class="project-card">
+                <div class="project-top">
+                    <span class="project-tag">JavaScript • DOM</span>
+                </div>
+                <h2>Interactive Task &amp; Expense Tracker</h2>
+                <p>
+                    Client-side app with filtering, live totals, and <code>localStorage</code> persistence across browser reloads.
+                </p>
+                <div class="project-links">
+                    <a href="#" class="btn btn-primary">Preview</a>
+                    <a href="#" class="btn btn-outline">Code</a>
+                </div>
+            </article>
+
+            <article class="project-card">
+                <div class="project-top">
+                    <span class="project-tag">Fetch API • Async JS</span>
+                </div>
+                <h2>Weather &amp; Info Lookup App</h2>
+                <p>
+                    Search tool that queries public API data asynchronously and handles loading and invalid-input states cleanly.
+                </p>
+                <div class="project-links">
+                    <a href="#" class="btn btn-primary">Preview</a>
+                    <a href="#" class="btn btn-outline">Code</a>
+                </div>
+            </article>
+        </section>
+    </main>
+
+    <footer class="site-footer">
+        <div class="footer-inner">
+            <p class="footer-copy">&copy; 2026 Michael Fortune. Built with HTML, CSS &amp; JavaScript.</p>
+
+            <ul class="footer-nav">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="project.html">Projects</a></li>
+                <li><a href="article.html">Articles</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+
+           <ul class="footer-links">
+    <li>
+        <a href="https://github.com/MK-stack-collab" target="_blank" rel="noopener noreferrer" aria-label="GitHub">
+            <i class="fa-brands fa-github"></i>
+        </a>
+    </li>
+    <li>
+        <a href="mailto:michaelfortune343@gmail.com" aria-label="Email">
+            <i class="fa-regular fa-envelope"></i>
+        </a>
+    </li>
+</ul>
+
+        </div>
+    </footer>
+
+
+    <script src="script.js"></script>
+</body>
+</html>
