@@ -6,8 +6,8 @@
     <title>Projects | MK</title>
     <link rel="stylesheet" href="styles/Index.css">
     <link rel="stylesheet" href="styles/projects.css">
-    <link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Tangerine">
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+     <!-- <link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Tangerine"> -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css"> 
 </head>
 
 <body>
@@ -51,8 +51,7 @@
                     Multi-page responsive portfolio featuring a mobile navigation drawer, persistent dark mode toggle, and custom hero layout.
                 </p>
                 <div class="project-links">
-                    <a href="index.html" class="btn btn-primary">View Live</a>
-                    <a href="#" class="btn btn-outline">Code</a>
+                    <a href="index.html" class="btn btn-primary-proj">View Live</a>
                 </div>
             </article>
 
@@ -65,8 +64,8 @@
                     Client-side app with filtering, live totals, and <code>localStorage</code> persistence across browser reloads.
                 </p>
                 <div class="project-links">
-                    <a href="#" class="btn btn-primary">Preview</a>
-                    <a href="#" class="btn btn-outline">Code</a>
+                    <a href="#" class="btn btn-primary-proj">Preview</a>
+
                 </div>
             </article>
 
@@ -74,21 +73,59 @@
                 <div class="project-top">
                     <span class="project-tag">Fetch API • Async JS</span>
                 </div>
+
+                <img src="images/weather.png" alt="">
                 <h2>Weather &amp; Info Lookup App</h2>
                 <p>
                     Search tool that queries public API data asynchronously and handles loading and invalid-input states cleanly.
                 </p>
                 <div class="project-links">
-                    <a href="#" class="btn btn-primary">Preview</a>
-                    <a href="#" class="btn btn-outline">Code</a>
+                    <a href="Imported/index.html" class="btn btn-primary-proj">Preview</a>
+
                 </div>
+                 </article>
+
+                <article class="project-card">
+                    <div class="project-top">
+                        <span class="project-tag">HTML • CSS</span>
+                    </div>
+
+                    <img src="images/Hotel.png" alt="">
+                    <h2>Static Hotel Landing Page.</h2>
+                    <p>
+               A landing page concept for a hotel stay focused on readable typography, organized room and amenity sections, and straightforward booking actions.
+                  </p>
+
+                  <div class="project-links">
+                    <a href="Imported/Hotel.html" class="btn btn-primary-proj" target="_blank" rel="noopener noreferrer">Preview</a>
+                  </div>
             </article>
+
+
+            <article class="project-card">
+                <div class="project-top">
+                    <span class="project-tag">
+                        HTML • CSS
+                    </span>
+                </div>
+                    <img src="images/Google.png" alt="">
+                    <h2>
+                        Static Google Clone
+                    </h2>
+                    <p>
+                        Recreated the classic Google search landing page using only HTML and CSS, practicing Flexbox/Grid alignment, hover and focus states, and responsive header/footer layouts.
+                    </p>
+                    <div class="project-links">
+                        <a href="Imported/google.html" class="btn btn-primary-proj" target="_blank" rel="noopener noreferrer">Preview</a>
+                    </div>
+            </article>
+
         </section>
     </main>
 
     <footer class="site-footer">
         <div class="footer-inner">
-            <p class="footer-copy">&copy; 2026 Michael Fortune. Built with HTML, CSS &amp; JavaScript.</p>
+            <p class="footer-copy">&copy; <span id="year"></span> MK. Built with HTML, CSS &amp; JavaScript.</p>
 
             <ul class="footer-nav">
                 <li><a href="index.html">Home</a></li>

@@ -179,9 +179,27 @@ h1 {
     background-color: #111111;
     color: #ffffff;
     border: 1.5px solid #111111;
+    /* width: 100%;
+    min-width: 250px;
+    text-align: center; */
+}
+
+.btn-primary-proj{
+    background-color: #111111;
+    color: #ffffff;
+    border: 1.5px solid #111111;
+    width: 100%;
+    min-width: 250px;
+    text-align: center;
 }
 
 body.dark-mode .btn-primary {
+    background-color: #ffffff;
+    color: #111111;
+    border-color: #ffffff;
+}
+
+body.dark-mode .btn-primary-proj {
     background-color: #ffffff;
     color: #111111;
     border-color: #ffffff;
